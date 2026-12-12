@@ -2,7 +2,7 @@
 Theresa is a LSTM (Long Short-Term Memory) model for universal crypto perpetual futures funding rate forecasting and downside risk warning via asymmetric loss. Here we represent her whole custom training framework, followed by an training example featuring a Delta-Neutral arbitrage case application.
 
 
-## Introduction
+## 1.引言 Introduction
 
 作为一种**有监督学习算法**，长短期记忆模型`Long Short-Term Nenory, LSTM`本质上是一种改进了门控的的循环神经网络`Recurrent Neural Network, RNN`，含有一个记忆单元($c_t$)和三套门控（遗忘门、输入门和输出门）。
 
@@ -26,3 +26,16 @@ Theoretically there are two reversed methods to achieve Delta Neutral. However, 
 
 基于这样的交易策略，我们使用**LSTM**构建了一个永续合约费率预测工具`Theresa`。`Theresa`的训练框架使用了非对称损失函数而非经典的MSE/MAE损失函数，以增强其对负费率的预测表现。
 
+
+## 2.快速开始 Quick Start
+
+## 3.如何使用自己的数据 How to Use Your Own Data
+
+## 4.训练诊断与性能评估 Diagnostics & Performance
+
+
+## ⚠️**免责声明 / Disclaimer:** 
+
+本工具仅供研究学习使用，**不构成任何投资或财务建议**。开发者及贡献者对因使用本软件或其中代码所造成的任何直接或间接财务损失，不承担任何法律责任。金融市场交易具有极高风险，请在真实交易前进行充分测试，并自行承担所有风险 (DYOR)。
+
+This project and its tools are provided for educational and research purposes only and **do not constitute financial or investment advice**. The developers and contributors assume no legal responsibility or liability for any direct or indirect financial losses incurred from the use of this software. Trading in financial markets involves significant risk. Always do your own research (DYOR) and test thoroughly before real trading.
